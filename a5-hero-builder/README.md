@@ -17,11 +17,3 @@ Choose 1, 2, or 3 from the menu, or Q to quit.
 
 ## Screenshot
 ![A5 running](screenshot.png)
-
-## AI / outside code
-[Be honest.]
-
-## Discussion
-**Prompt:** [paste the A5 card prompt you chose]
-
-[3 to 4 sentences, your own words, tied to the real-world parallel.]
