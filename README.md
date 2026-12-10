@@ -12,7 +12,7 @@
 | Final Project: Lost In Time (Text Adventure Game) | [final-project](final-project) |
 
 ## Resume bullets
-- **A4 Grade Book:** [bullet]
+- **A4 Grade Book:** Built a Python grade book lookup using dictionaries that retrieves a student's record or creates one from comma-separated input, then reports average, highest score, and above-average count.
 - **A5 Hero Builder:** [bullet]
 - **A7 Hero Builder Part 3:** [bullet]
 - **Final Project: Lost In Time:** Built an 8-ending interactive text adventure in Python using dictionary-driven story data, a choice-history list that supports go-back and restart, and input validation that re-prompts on bad entries.
