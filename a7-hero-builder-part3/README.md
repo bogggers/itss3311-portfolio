@@ -9,9 +9,6 @@ Runs a battle report simulator that doesn't crash on bad input or bad files:
 - `assert` statements guard against bugs (negative bonus or total damage)
 - 4 plain-assert tests run every time the program starts
 
-## Resume
-Hardened a Python battle simulator with try/except/else/finally so invalid input, zero-round battles, and missing or damaged save files never crash it.
-
 ## How to run
 ```bash
 python hero_builder_part3.py
