@@ -9,11 +9,13 @@
 | A4: Student Grade Book Lookup | [a4-grade-book](a4-grade-book) |
 | A5: Hero Builder Toolkit | [a5-hero-builder](a5-hero-builder) |
 | A7: Hero Builder Part 3 | [a7-hero-builder-part3](a7-hero-builder-part3) |
+| Final Project: Lost In Time (Text Adventure Game) | [final-project](final-project) |
 
 ## Resume bullets
 - **A4 Grade Book:** [bullet]
 - **A5 Hero Builder:** [bullet]
 - **A7 Hero Builder Part 3:** [bullet]
+- **Final Project: Lost In Time:** Built an 8-ending interactive text adventure in Python using dictionary-driven story data, a choice-history list that supports go-back and restart, and input validation that re-prompts on bad entries.
 
 ## The Career Map card that surprised me most
 [One sentence: which card, and why. Pick one you actually read.]
