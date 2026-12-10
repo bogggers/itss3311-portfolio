@@ -15,8 +15,5 @@ python hero_builder.py
 ```
 Choose 1, 2, or 3 from the menu, or Q to quit.
 
-## Screenshot
-![A5 running](screenshot.png)
-
 ## Discussion
 Well-designed functions return values instead of printing them because returned values can be reused in other parts of a program. Printing only displays information to the user, while returning allows the result to be stored, modified, or passed to another function. This makes code more flexible, reusable, and easier to test and debug.
