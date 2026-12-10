@@ -7,9 +7,6 @@ above average, and a sorted copy of the scores. If not, it offers to add them
 by parsing comma-separated text (like `70,85,90`) into a list of integers,
 then reports the same stats.
 
-## Resume
-Built a Python grade book lookup using dictionaries that retrieves a student's record or creates one from comma-separated input, then reports average, highest score, and above-average count.
-
 ## How to run
 ```bash
 python grade_book_lookup.py
