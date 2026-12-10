@@ -18,4 +18,4 @@
 - **Final Project: Lost In Time:** Built an 8-ending interactive text adventure in Python using dictionary-driven story data, a choice-history list that supports go-back and restart, and input validation that re-prompts on bad entries.
 
 ## The Career Map card that surprised me most
-[One sentence: which card, and why. Pick one you actually read.]
+The Rubber Duck Debugging surprised me because it seemed like such a silly idea, but in practice it helped me solve problems I had on my final project. I was also surprised how well it taught me to articulate problems.
