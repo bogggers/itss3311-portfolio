@@ -14,6 +14,9 @@ Features:
 - Input validation re-prompts on blank names, non-numbers, and out-of-range choices
 - Play-again loop, and long text is wrapped with the standard library `textwrap`
 
+## Resume
+Built an 8-ending interactive text adventure in Python using dictionary-driven story data, a choice-history list for go-back and restart, and input validation that re-prompts on bad entries.
+
 ## How to run
 ```bash
 python final_project.py
@@ -23,10 +26,6 @@ to restart.
 
 ## Screenshot
 ![Final project running](screenshot.png)
-
-## AI / outside code
-[Be honest. `textwrap` is Python's standard library. Say what, if anything,
-AI helped with.]
 
 ## What I'd improve
 [Optional, 1 to 2 sentences. Interviewers like this. For example, saving which
