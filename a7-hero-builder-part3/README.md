@@ -16,8 +16,5 @@ python hero_builder_part3.py
 It prints "All tests passed!" first. If `hero_save.txt` doesn't exist, it
 uses a guest hero. [Optional: include a sample hero_save.txt in this folder.]
 
-## Screenshot
-![A7 running](screenshot.png)
-
 ## Discussion
 Code should raise an exception when something unexpected happens during normal program execution, such as invalid user input or a missing file. An assertion should be used to check assumptions that should always be true while the program is running, usually during development and testing. Exceptions help handle errors that could happen during normal use, while assertions help catch mistakes in the code.
