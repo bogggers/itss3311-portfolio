@@ -9,9 +9,6 @@ A menu-driven RPG toolkit built from three reusable functions:
 Each function returns its result instead of printing it, and a menu loop
 lets the player use the toolkit repeatedly.
 
-## Resume
-Built modular Python functions (default role, optional bonus, default XP) that can be called independently by any part of a program.
-
 ## How to run
 ```bash
 python hero_builder.py
