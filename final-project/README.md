@@ -21,9 +21,6 @@ python final_project.py
 Enter your name, then type the number of your choice. Type B to go back or R
 to restart.
 
-## Screenshot
-![Final project running](screenshot.png)
-
 ## What I'd improve
 [Optional, 1 to 2 sentences. Interviewers like this. For example, saving which
 endings the player has found.]
